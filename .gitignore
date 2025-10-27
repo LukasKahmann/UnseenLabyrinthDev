@@ -72,3 +72,15 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+Content/GameSystems/Assets
+Content/Assets
+Content/Characters/Lucille
+Content/Dungeon
+Content/GameSystems/GridSystem/Assets
+Content/Characters/Mannequins
+Content/Game/Maps
+Windows/Engine/Binaries
+Windows/UnseenLabTest/Content/Paks/UnseenLabTest-Windows.ucas
+Windows/UnseenLabTest/Content/Paks/UnseenLabTest-Windows.pak
+Windows/UnseenLabTest/Content/Paks/UnseenLabTest-Windows.utoc
